@@ -1,0 +1,3703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title style="background-color:rgb(24, 128, 169);">C Programs Explorer</title>
+  <!-- <link rel="stylesheet" href="styles1.css"> -->
+</head>
+<body style="background-color: beige;">
+
+  <header>
+    <h1 style="background-color: skyblue;"> <b><font color="purple"> <center>C Programs</center> </font> </b></h1>
+
+  </header>
+
+  <div class="main-container">
+    <!-- LEFT: Vertical scrollable blue buttons -->
+    <aside class="sidebar" aria-label="Programs list">
+      <h3 style="background-color:skyblue;">List of Programs</h3>
+      <div class="scroll-box">
+        <a href="#basic"><b>1.Basic Input/Output</b></a><br>
+         <a href="#functions"><b>2.Functions</b></a><br>
+          <a href="#loops"><b>3.Loops</b></a><br>
+        <a href="#single-dimensional-array"><b>4.Single Dimensional Array</b></a><br>
+        <a href="#strings"><b>5.Strings</b></a><br>
+        <a href="#structures"><b>6.Structures</b></a><br>
+        <a href="#decision"><b>7.Decision Control Structure</b></a><br>
+        <a href="#operators"><b>8.Operators</b></a><br>
+        <a href="#multi-dimensional-array"><b>9.Multi-Dimensional Array</b></a><br>
+      </div>
+    </aside>
+
+    <main class="content">
+      <h2><b>Welcome to C Programs!</b></h2>
+      <h3></b>Select a program from the left to view its questions and code.</b></h3>
+    
+    
+      <section id="basic">
+        <h2>Basic Input/Output</h2>
+
+        <div class="question-box">
+          <p><strong>1.</strong> Write a program to print the message: “Today I made my first C program.”</p>
+          <details>
+            <summary>View Code ▸</summary>
+            <pre>#include &lt;stdio.h&gt;
+int main() {
+    printf("Today I made my first C program.");
+    return 0;
+}</pre>
+          <!-- NEW OUTPUT SECTION -->
+<div class="output-box">
+  <strong>Output:</strong>
+  <pre class="output">Today I made my first C program.</pre>
+</div>
+          </details>
+        </div>
+
+  <div class="question-box">
+    <p><strong>2.</strong> Write a program to input a character and display it on the screen.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+// #include &lt;conio.h&gt;
+void main(){
+    char x;
+    // clrscr();
+    printf("Enter your character here: ");
+    x = getch();
+    printf("%c", x);
+    printf("\nYour Character is %c", x);
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Enter your character here: a
+a
+Your Character is a</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>3.</strong> Write a program to read only 4 characters from the keyboard and display them each on a separate line.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+       #include &lt;conio.h&gt;
+void main(){
+    char a,b,c,d;
+    clrscr();
+    printf("Enter 4 Characters you like:- ");
+    scanf("%c%c%c%c", &a, &b, &c, &d);
+    printf("Here are the Characters you entered:- \n%c\n%c\n%c\n%c", a, b, c, d);
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Enter 4 Characters you like:- A B C D
+Here are the Characters you entered:-
+A
+B
+C
+D</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>4.</strong> Write a program to print your name at the center of the first line.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+void main(){
+    int i;
+    clrscr();
+    printf("\t\t\t\t    ");
+    printf("SHIPRA");
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">SHIPRA</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>5.</strong> Write a program to store a single quote in a variable and display it on the screen.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+void main(){
+    char x;
+    clrscr();
+    x = '\'';
+    printf("%c", x);
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">'</pre>
+      </div>
+    </details>
+  </div>
+
+  
+  <div class="question-box">
+    <p><strong>6.</strong> Write a program to print your name five times with a blinking effect.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;dos.h&gt;
+#include windows.h;
+void main(){
+    int i;
+    for(i=0; i&lt;5; i++){
+        sleep(2);
+        printf("SHIPRA");
+        delay(200);
+        clrscr();
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">(Name "SHIPRA" blinks five times on screen)</pre>
+      </div>
+     
+    </details>
+  </div>
+
+ 
+  <div class="question-box">
+    <p><strong>7.</strong> Write a program to print your name at the center of the first line.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+void main(){
+    int i;
+    clrscr();
+    printf("\t\t\t\t    ");
+    printf("SHIPRA");
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">SHIPRA</pre>
+      </div>
+      
+    </details>
+  </div>
+
+  
+  <div class="question-box">
+    <p><strong>8.</strong> Write a program to display this output:</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+void main(){
+    int i;
+    clrscr();
+    printf("#include&lt;stdio.h&gt;\n#include&lt;conio.h&gt; \n#include&lt;dos.h&gt; \n
+    void main () { \nclrscr(); \nprintf(\"hello,welcome to c\"); \ndelay(5000); \n}");
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">#include<stdio.h>
+#include<conio.h>
+#include<dos.h>
+void main () {
+clrscr();
+printf("hello,welcome to c");
+delay(5000);
+}</pre>
+      </div>
+      
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>9.</strong> Write a program to print your name at the center of the page.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+void main(){
+    int i;
+    clrscr();
+    printf("\n\n\n\n\n\n\n\n\n\n\n\n");
+    printf("\t\t\t\t    ");
+    printf("SHIPRA");
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">
+            
+            
+            
+            
+            
+                            SHIPRA
+            
+            
+            
+            
+            
+            
+            
+        </pre>
+      </div>
+    </details>
+  </div>
+
+   <div class="question-box">
+    <p><strong>10.</strong> Enter password display like ****** </p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include <stdio.h>
+#include <conio.h>
+
+void main() {
+    char password[20];
+    int i = 0;
+    char ch;
+
+    printf("Enter password: ");
+
+    while(1) {
+        ch = getch();  // Read a single character without echo
+        if(ch == 13) { // Enter key ASCII = 13
+            break;
+        }
+        password[i] = ch;
+        i++;
+        printf("*"); // Print * instead of actual character
+    }
+    password[i] = '\0'; // Null-terminate the string
+
+    printf("\nYour password is: %s\n", password);
+}
+
+ </pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Enter password: ********
+Your password is: Hello123
+
+</pre>
+      </div>
+    </details>
+  </div>
+
+   <div class="question-box">
+    <p><strong>11.</strong> Enter two character from user and print ASCII value </p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include <stdio.h>
+
+void main() {
+    char ch1, ch2;
+
+    printf("Enter first character: ");
+    scanf(" %c", &ch1);
+
+    printf("Enter second character: ");
+    scanf(" %c", &ch2);
+
+    printf("ASCII value of '%c' = %d\n", ch1, ch1);
+    printf("ASCII value of '%c' = %d\n", ch2, ch2);
+}
+
+ </pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Enter first character: A
+Enter second character: z
+ASCII value of 'A' = 65
+ASCII value of 'z' = 122
+
+
+</pre>
+      </div>
+      
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>12.</strong>Print all ASCII character 0 to 127 </p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include <stdio.h>
+
+void main() {
+    int i;
+
+    printf("ASCII characters from 0 to 127:\n");
+
+    for(i = 0; i <= 127; i++) {
+        printf("ASCII %3d = %c\n", i, i);
+    }
+}
+
+ </pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">ASCII  0 = 
+ASCII  1 = 
+ASCII  2 = 
+ASCII  3 = 
+...
+ASCII 32 =  
+ASCII 33 = !
+ASCII 34 = "
+...
+ASCII 65 = A
+ASCII 66 = B
+...
+ASCII 97 = a
+ASCII 98 = b
+...
+ASCII 127 = 
+
+</pre>
+      </div>
+    </details>
+  </div>
+
+</section>
+
+
+<!-- FUNCTIONS -->
+      <section id="functions">
+        <h2>Functions</h2>
+        
+  <div class="question-box">
+    <p><strong>1.</strong> Write a program to perform multiple operations (addition, subtraction, multiplication, division) using functions.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+
+int input(){
+    int x;
+    printf("Enter the number: ");
+    scanf("%d",&x);
+    return x;
+}
+
+void output(int r){
+    printf("%d",r);
+}
+
+void add(){
+    int x,y,z;
+    x=input();
+    y=input();
+    z=x+y;
+    output(z);
+}
+
+void sub(){
+    int x,y,z;
+    x=input();
+    y=input();
+    z=x-y;
+    output(z);
+}
+
+void mul(){
+    int x,y,z;
+    x=input();
+    y=input();
+    z=x*y;
+    output(z);
+}
+
+void divi(){
+    float x,y,z;
+    x=input();
+    y=input();
+    z= x/y;
+    printf("%f",z);
+}
+
+void pos(){
+    int x;
+    x = input();
+    if (x&gt;0 &amp;&amp; x!=0)
+        printf("the answer is %d",-x);
+    else
+        printf("the answer is %d",x*x);
+}
+
+void greater(){
+    int x,y;
+    x=input();
+    y=input();
+    if(x&gt;y)
+        printf("%d",x);
+    else
+        printf("%d",y);
+}
+
+void last(){
+    int x;
+    x = input();
+    printf("The last digit is %d",x%10);
+}
+
+void great(){
+    int x,y,z;
+    x=input();
+    y=input();
+    printf("\nEnter the 3rd number: ");
+    scanf("%d",&z);
+    if (x&gt;y &amp;&amp; x&gt;z)
+        output(x);
+    else if(y&gt;x &amp;&amp; y&gt;z)
+        output(y);
+    else
+        output(z);
+}
+
+void main(){
+    clrscr();
+    printf("\nAddition\n");
+    add();
+    printf("\nSubtraction\n");
+    sub();
+    printf("\nMultiplication\n");
+    mul();
+    printf("\nAddition\n");
+    add();
+    printf("\nDivision\n");
+    divi();
+    printf("\nSubtraction\n");
+    sub();
+    printf("\nNegative or Square\n");
+    pos();
+    printf("\nDivision\n");
+    divi();
+    printf("\nGreater number\n");
+    greater();
+    printf("\nLast digit\n");
+    last();
+    printf("\nGreatest number among three\n");
+    great();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Program performs multiple arithmetic operations using user-defined functions.</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>2.</strong> Write a program to enter 10 numbers from the user and display their total.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+
+int num(){
+    int x;
+    scanf("%d",&x);
+    return x;
+}
+
+void main(){
+    int i,nums[10];
+    clrscr();
+    for(i=0;i&lt;=9;i++){
+        printf("Enter the number %d: ",i+1);
+        nums[i]=num();
+    }
+    for(i=0;i&lt;=8;i++){
+        nums[i+1]=nums[i+1]+nums[i];
+    }
+    printf("\nThe total of your 10 numbers is: %d",nums[9]);
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays the total sum of 10 numbers entered by the user.</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>3.</strong> Write a program to return an array from a function.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+
+char fun(int i){
+    char array[10];
+    int x;
+    for(x=0;x&lt;=9;x++){
+        array[x]=x+1;
+    }
+    return array[i];
+}
+
+void main(){
+    int i;
+    char array[10];
+    clrscr();
+    for(i=0;i&lt;=9;i++){
+        array[i]=fun(i);
+    }
+    for(i=0;i&lt;=9;i++){
+        printf("Number %d: %d\n",i+1,array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays an array returned from a function.</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>4.</strong> Make the following programs using local and global variables — factorial, reverse, palindrome, prime numbers, Armstrong, and Fibonacci.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include <stdio.h>
+#include <math.h>
+
+// Global variable
+int num;
+
+void factorial() {
+    int i, fact = 1; // local variable
+    for(i = 1; i <= num; i++)
+        fact *= i;
+    printf("Factorial of %d = %d\n", num, fact);
+}
+
+void reverse() {
+    int rev = 0, temp = num; // local variable
+    while(temp != 0) {
+        rev = rev * 10 + temp % 10;
+        temp /= 10;
+    }
+    printf("Reverse of %d = %d\n", num, rev);
+}
+
+void palindrome() {
+    int rev = 0, temp = num;
+    while(temp != 0) {
+        rev = rev * 10 + temp % 10;
+        temp /= 10;
+    }
+    if(rev == num)
+        printf("%d is a palindrome\n", num);
+    else
+        printf("%d is not a palindrome\n", num);
+}
+
+void prime() {
+    int i, flag = 0;
+    for(i = 2; i <= num/2; i++) {
+        if(num % i == 0) {
+            flag = 1;
+            break;
+        }
+    }
+    if(num <= 1)
+        printf("%d is not a prime number\n", num);
+    else if(flag == 0)
+        printf("%d is a prime number\n", num);
+    else
+        printf("%d is not a prime number\n", num);
+}
+
+void armstrong() {
+    int temp = num, sum = 0, rem, digits = 0;
+    while(temp != 0) {
+        digits++;
+        temp /= 10;
+    }
+    temp = num;
+    while(temp != 0) {
+        rem = temp % 10;
+        sum += pow(rem, digits);
+        temp /= 10;
+    }
+    if(sum == num)
+        printf("%d is an Armstrong number\n", num);
+    else
+        printf("%d is not an Armstrong number\n", num);
+}
+
+void fibonacci() {
+    int i, t1 = 0, t2 = 1, next;
+    printf("Fibonacci series up to %d terms: ", num);
+    for(i = 1; i <= num; i++) {
+        printf("%d ", t1);
+        next = t1 + t2;
+        t1 = t2;
+        t2 = next;
+    }
+    printf("\n");
+}
+
+void main() {
+    // Example usage
+    num = 5; // global variable
+    factorial();
+    reverse();
+    palindrome();
+    prime();
+    armstrong();
+    fibonacci();
+}
+</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Factorial of 5 = 120
+Reverse of 5 = 5
+5 is a palindrome
+5 is a prime number
+5 is not an Armstrong number
+Fibonacci series up to 5 terms: 0 1 1 2 3
+</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>5.</strong> Make a function to find out power of a number (base and exponent entered by user).</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+
+int power(int,int);
+
+void main(){
+    int n,p,x;
+    clrscr();
+    printf("Enter the Base Number: ");
+    scanf("%d",&n);
+    printf("Enter the Power of the Number: ");
+    scanf("%d",&p);
+    x=power(n,p);
+    printf("Here is the result: %d",x);
+    getch();
+}
+
+int power(int n,int p){
+    int x=1,i;
+    for(i=0;i&lt;p;i++){
+        x=x*n;
+    }
+    return x;
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays the result of raising the base number to the entered power.</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>6.</strong> Swap numbers using Call by Address.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include <stdio.h>
+
+void swap(int *a, int *b) {
+    int temp;
+    temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+void main() {
+    int x = 10, y = 20;
+    printf("Before swapping: x = %d, y = %d\n", x, y);
+    swap(&x, &y); // call by address
+    printf("After swapping: x = %d, y = %d\n", x, y);
+}
+
+</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Before swapping: x = 10, y = 20
+After swapping: x = 20, y = 10
+.</pre>
+      </div>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <p><strong>7.</strong> Make a function to find out cube of a user-entered number.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+
+int Cube(int);
+
+void main(){
+    int n,x;
+    clrscr();
+    printf("Enter the Number: ");
+    scanf("%d",&n);
+    x=Cube(n);
+    printf("Here is the result: %d",x);
+    getch();
+}
+
+int Cube(int n){
+    int x=1,i;
+    for(i=0;i&lt;3;i++){
+        x=x*n;
+    }
+    return x;
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays the cube of the number entered by the user.</pre>
+      </div>
+    </details>
+  </div>
+
+    <div class="question-box">
+    <p><strong>8.</strong> Swap numbers using Call by Function.</p>
+    <details>
+      <summary>View Code ▸</summary>
+      <pre>#include&lt;stdio.h&gt;
+        #include&lt;conio.h&gt;
+
+int swap(int a, int b, int *x, int *y) {
+    int temp = a;
+    a = b;
+    b = temp;
+    *x = a;
+    *y = b;
+}
+
+void main() {
+    int a = 15, b = 25;
+    printf("Before swapping: a = %d, b = %d\n", a, b);
+    swap(a, b, &a, &b); // call by function with return via pointers
+    printf("After swapping: a = %d, b = %d\n", a, b);
+}
+</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Before swapping: a = 15, b = 25
+After swapping: a = 25, b = 15
+.</pre>
+      </div>
+    </details>
+  </div>
+</section>
+
+      <section id="loops">
+        <h2>Loops</h2>
+        
+        <section class="question-box">
+  <p><strong>Q1.</strong> Enter a number from the user and find out the binary of that number.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num, rem, arr[16], x = 0, i;
+    printf("Enter the number to find its binary : ");
+    scanf("%d", &num);
+
+    while (num != 0) {
+        rem = num % 2;
+        arr[x] = rem;
+        num = num / 2;
+        x++;
+    }
+
+    for (i = x - 1; i >= 0; i--) {
+        printf("%d", arr[i]);
+    }
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter the number to find its binary : 10
+Binary: 1010</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q2.</strong> Enter a number from the user and check that the number is divisible by any prime number or not.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num, prime, got = 0;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+
+    for (int i = 2; i <= num / 2; i++) {
+        prime = 1;
+        for (int j = 2; j <= i / 2; j++) {
+            if (i % j == 0) {
+                prime = 0;
+                break;
+            }
+        }
+        if (prime && num % i == 0) {
+            got = 1;
+            break;
+        }
+    }
+
+    if (got)
+        printf("The number %d is divisible by a prime number", num);
+    else
+        printf("The number %d is not divisible by a prime number", num);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 21
+The number 21 is divisible by a prime number</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q3.</strong> Enter a number from the user and check it is a prime number or not.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+
+    if (num <= 1)
+        printf("%d is not a Prime number", num);
+    else {
+        int flag = 1;
+        for (int i = 2; i <= num / 2; i++) {
+            if (num % i == 0) {
+                flag = 0;
+                break;
+            }
+        }
+        if (flag)
+            printf("%d is a Prime number", num);
+        else
+            printf("%d is not a Prime number", num);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 7
+7 is a Prime number</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q4.</strong> Enter a number from the user and print all digits of the number in a separate line.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+
+    while (num != 0) {
+        printf("%d\n", num % 10);
+        num = num / 10;
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 1234
+4
+3
+2
+1</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q5.</strong> Write a program to print your name 1 lakh times.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    for (int i = 0; i < 100000; i++) {
+        printf("Amanjot\n");
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Output:</strong>
+      <pre>Output will vary (Name printed 1,00,000 times)</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q7.</strong> Enter a number from the user and print the series from 1 to that number.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    for (int i = 1; i <= num; i++) {
+        printf("%d\n", i);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 5
+1
+2
+3
+4
+5</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q8.</strong> Enter a number from the user and print that number 100 times.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    for (int i = 0; i < 100; i++) {
+        printf("%d\n", num);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Output:</strong>
+      <pre>Output will vary (Number printed 100 times)</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q9.</strong> Write a program to print all odd numbers between 1 to 100.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    printf("Odd numbers between 1 to 100:\n");
+    for (int i = 1; i <= 100; i += 2) {
+        printf("%d\n", i);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Odd numbers between 1 to 100:
+1
+3
+5
+...
+99</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q10.</strong> Write a program to print the table of 4 till 20.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num = 4;
+    printf("Table of 4:\n");
+    for (int i = 1; i <= 20; i++) {
+        printf("%d * %d = %d\n", num, i, num * i);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Table of 4:
+4 * 1 = 4
+4 * 2 = 8
+...
+4 * 20 = 80</pre>
+    </div>
+  </details>
+</section>
+
+
+<section class="question-box">
+  <p><strong>Q11.</strong> Enter a number from the user and find its factorial.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    long long fact = 1;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    for (int i = 1; i <= num; i++) {
+        fact *= i;
+    }
+    printf("Factorial of %d is %lld", num, fact);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 5
+Factorial of 5 is 120</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q12.</strong> Enter a number from the user and print the sum of digits of that number.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num, sum = 0, rem;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    while (num != 0) {
+        rem = num % 10;
+        sum += rem;
+        num /= 10;
+    }
+    printf("Sum of digits = %d", sum);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 1234
+Sum of digits = 10</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q13.</strong> Enter a number from the user and reverse that number.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num, rev = 0;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    while (num != 0) {
+        rev = rev * 10 + (num % 10);
+        num /= 10;
+    }
+    printf("Reversed number = %d", rev);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 1234
+Reversed number = 4321</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q14.</strong> Enter a number and check whether it is a palindrome or not.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num, rev = 0, temp;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    temp = num;
+    while (num != 0) {
+        rev = rev * 10 + (num % 10);
+        num /= 10;
+    }
+    if (rev == temp)
+        printf("%d is a Palindrome", temp);
+    else
+        printf("%d is not a Palindrome", temp);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 121
+121 is a Palindrome</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q15.</strong> Enter a number and print its multiplication table up to 10.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    for (int i = 1; i <= 10; i++) {
+        printf("%d x %d = %d\n", num, i, num * i);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 7
+7 x 1 = 7
+...
+7 x 10 = 70</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q16.</strong> Enter a number and print all even numbers up to that number.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    for (int i = 2; i <= num; i += 2) {
+        printf("%d ", i);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 10
+2 4 6 8 10</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q17.</strong> Find the sum of first 10 natural numbers.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int sum = 0;
+    for (int i = 1; i <= 10; i++) {
+        sum += i;
+    }
+    printf("Sum of first 10 natural numbers = %d", sum);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Sum of first 10 natural numbers = 55</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q18.</strong> Enter two numbers and find their power (x<sup>y</sup>).</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int base, exp;
+    long long power = 1;
+    printf("Enter base and exponent: ");
+    scanf("%d %d", &base, &exp);
+    for (int i = 1; i <= exp; i++) {
+        power *= base;
+    }
+    printf("%d^%d = %lld", base, exp, power);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter base and exponent: 2 5
+2^5 = 32</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q19.</strong> Display Fibonacci series up to n terms.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int n, t1 = 0, t2 = 1, nextTerm;
+    printf("Enter number of terms: ");
+    scanf("%d", &n);
+    printf("Fibonacci Series: ");
+    for (int i = 1; i <= n; i++) {
+        printf("%d ", t1);
+        nextTerm = t1 + t2;
+        t1 = t2;
+        t2 = nextTerm;
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter number of terms: 7
+Fibonacci Series: 0 1 1 2 3 5 8</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q20.</strong> Calculate the sum of digits until a single digit is obtained.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int num, sum;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    do {
+        sum = 0;
+        while (num != 0) {
+            sum += num % 10;
+            num /= 10;
+        }
+        num = sum;
+    } while (sum >= 10);
+    printf("Final single digit sum = %d", sum);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 9875
+Final single digit sum = 2</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q21.</strong> Write a program to find the GCD of two numbers.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    while (a != b) {
+        if (a > b)
+            a -= b;
+        else
+            b -= a;
+    }
+    printf("GCD = %d", a);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter two numbers: 24 36
+GCD = 12</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q22.</strong> Print the factorial of all numbers from 1 to 10.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    for (int i = 1; i <= 10; i++) {
+        long long fact = 1;
+        for (int j = 1; j <= i; j++) {
+            fact *= j;
+        }
+        printf("Factorial of %d = %lld\n", i, fact);
+    }
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Factorial of 1 = 1
+Factorial of 2 = 2
+...
+Factorial of 10 = 3628800</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q23.</strong> Display the sum of even and odd numbers between 1 and n separately.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int n, evenSum = 0, oddSum = 0;
+    printf("Enter a number : ");
+    scanf("%d", &n);
+    for (int i = 1; i <= n; i++) {
+        if (i % 2 == 0)
+            evenSum += i;
+        else
+            oddSum += i;
+    }
+    printf("Sum of even numbers = %d\n", evenSum);
+    printf("Sum of odd numbers = %d\n", oddSum);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 10
+Sum of even numbers = 30
+Sum of odd numbers = 25</pre>
+    </div>
+  </details>
+</section>
+
+<section class="question-box">
+  <p><strong>Q24.</strong> Write a program to check whether a number is Armstrong or not.</p>
+  <details>
+    <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+
+int main() {
+    int num, temp, rem, n = 0;
+    double result = 0.0;
+    printf("Enter a number : ");
+    scanf("%d", &num);
+    temp = num;
+
+    while (temp != 0) {
+        temp /= 10;
+        ++n;
+    }
+    temp = num;
+    while (temp != 0) {
+        rem = temp % 10;
+        result += pow(rem, n);
+        temp /= 10;
+    }
+    if ((int)result == num)
+        printf("%d is an Armstrong number.", num);
+    else
+        printf("%d is not an Armstrong number.", num);
+    return 0;
+}
+    </pre>
+    <div class="output-box">
+      <strong>Sample Output:</strong>
+      <pre>Enter a number : 153
+153 is an Armstrong number.</pre>
+    </div>
+  </details>
+</section>
+
+
+<section id="single-dimensional-array">
+  <h2>Single Dimensional Array</h2>
+
+  <!-- Q1 -->
+  <div class="question-box">
+    <p><strong>1.</strong> Enter an array from user and display all the values.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    char array[5];
+    int i;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.): ",i+1);
+        scanf("%c",&array[i]);
+    }
+    printf("Printing the array: ");
+    for(i=0;i&lt;5;i++) {
+        printf("%c ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Output will vary depending on user input (array elements displayed).</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q2 -->
+  <div class="question-box">
+    <p><strong>2.</strong> Enter an array from user and print the array in reverse order.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    char array[5];
+    int i;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.) value: ",i+1);
+        scanf("%c",&array[i]);
+    }
+    printf("Printing the array in reverse: ");
+    for(i=4;i&gt;=0;i--) {
+        printf("%c ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Array values printed in reverse order (output will vary).</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q3 -->
+  <div class="question-box">
+    <p><strong>3.</strong> Enter an array from user and copy the array into second array.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    char array1[5], array2[5];
+    int i;
+    clrscr();
+    printf("Enter the array1(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.): ",i+1);
+        scanf("%c",&array1[i]);
+    }
+    for(i=0;i&lt;5;i++) {
+        array2[i]=array1[i];
+    }
+    printf("Printing the copied array2: ");
+    for(i=0;i&lt;5;i++) {
+        printf("%c ",array2[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Copied array displayed successfully (output will vary).</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q4 -->
+  <div class="question-box">
+    <p><strong>4.</strong> Enter an array from user and copy the array into second array in reverse order.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    char array1[5], array2[5];
+    int i;
+    clrscr();
+    printf("Enter the array1(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.): ",i+1);
+        scanf("%c",&array1[i]);
+    }
+    for(i=0;i&lt;5;i++) {
+        array2[i]=array1[5-1-i];
+    }
+    printf("Printing the reverse copied array2: ");
+    for(i=0;i&lt;5;i++) {
+        printf("%c ",array2[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Copied array displayed in reverse order (output will vary).</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q5 -->
+  <div class="question-box">
+    <p><strong>5.</strong> Enter an array from user and print the numbers which are even.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5];
+    int i;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    printf("Printing the even numbers: ");
+    for(i=0;i&lt;5;i++) {
+        if(array[i]%2==0)
+            printf("%d ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays all even numbers from the entered array.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q6 -->
+  <div class="question-box">
+    <p><strong>6.</strong> Enter an array from user and print the numbers which are positive.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5];
+    int i;
+    clrscr();
+    printf("Enter the array values(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    printf("Printing the positive numbers: ");
+    for(i=0;i&lt;5;i++) {
+        if(array[i]&gt;0)
+            printf("%d ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays all positive numbers from the array.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q7 -->
+  <div class="question-box">
+    <p><strong>7.</strong> Enter an array from user and square all the values.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5];
+    int i;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    for(i=0;i&lt;5;i++) {
+        array[i]=array[i]*array[i];
+    }
+    printf("Printing squared values of array: ");
+    for(i=0;i&lt;5;i++) {
+        printf("%d ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Each array value displayed as its square (output will vary).</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+    <!-- Q8 -->
+  <div class="question-box">
+    <p><strong>8.</strong> Enter an array from user and print the odd numbers of the array.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5];
+    int i;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    printf("Printing the odd numbers: ");
+    for(i=0;i&lt;5;i++) {
+        if(array[i]%2!=0)
+            printf("%d ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays only the odd numbers from the entered array.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q9 -->
+  <div class="question-box">
+    <p><strong>9.</strong> Enter an array from user and add all the values.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5], i, sum=0;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    for(i=0;i&lt;5;i++) {
+        sum = sum + array[i];
+    }
+    printf("Sum of all the values: %d", sum);
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays the total sum of all entered array elements.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q10 -->
+  <div class="question-box">
+    <p><strong>10.</strong> Enter 5 values of array from user, then enter a value and search it in the array. Print “Found” if present else “Not Found”.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5], i, c;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    printf("Enter the value to search: ");
+    scanf("%d",&c);
+    for(i=0;i&lt;5;i++) {
+        if(array[i]==c) {
+            printf("Found");
+            goto jump;
+        }
+    }
+    printf("Not Found");
+    jump:
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays “Found” if the searched number exists, otherwise “Not Found”.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q11 -->
+  <div class="question-box">
+    <p><strong>11.</strong> Enter an array from user and display the array in ascending order.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5], i, j, temp;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    for(i=0;i&lt;5;i++) {
+        for(j=i+1;j&lt;5;j++) {
+            if(array[i]&gt;array[j]) {
+                temp = array[j];
+                array[j] = array[i];
+                array[i] = temp;
+            }
+        }
+    }
+    printf("Array in ascending order: \n");
+    for(i=0;i&lt;5;i++) {
+        printf("%d ",array[i]);
+    }
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Array elements displayed in sorted ascending order.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+  <!-- Q12 -->
+  <div class="question-box">
+    <p><strong>12.</strong> Enter an array from user and display the maximum value of the array.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre>#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+#include &lt;string.h&gt;
+
+void main() {
+    int array[5], i, check=0;
+    clrscr();
+    printf("Enter the array(size limit: 5): \n");
+    for(i=0;i&lt;5;i++) {
+        fflush(stdin);
+        printf("%d.)Value: ",i+1);
+        scanf("%d",&array[i]);
+    }
+    for(i=0;i&lt;5;i++) {
+        if(check&lt;array[i])
+            check=array[i];
+    }
+    printf("Maximum value of the array: %d", check);
+    getch();
+}</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays the maximum number from the entered array.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+</section>
+
+ <div class="question-box">
+    <p><strong>13.</strong> Enter minimum value of the array.</p>
+    <details>
+      <summary>View Code ▸</summary>
+<pre> 
+#include<stdio.h>
+#include<conio.h>
+#include<string.h>
+
+void main(){
+int array[5],i,check=array[0];
+clrscr();
+printf("Enter the array(size limit: 5): \n");
+for(i=0;i<5;i++){
+fflush(stdin);
+printf("%d.)Value: ",i+1);
+scanf("%d",&array[i]);
+}
+for(i=0;i<5;i++){
+if(check>array[i])check=array[i];
+}
+printf("Minimum value of the array %d",check);
+getch();
+}
+    }</pre>
+      <div class="output-box">
+        <strong>Output:</strong>
+        <pre class="output">Displays the Minimum number from the entered array.</pre>
+      </div>
+      <div class="code-actions">
+        <a href="#">Copy Code</a>
+        <a href="#">Download Code</a>
+      </div>
+    </details>
+  </div>
+
+</section>
+
+<section id="strings">
+  <h2> Strings</h2>
+
+  
+  <div class="question-box">
+    <h3>1. Enter a string from the user and convert it into Uppercase.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if(str[i]&gt;='a'&& str[i]&lt;='z'){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Here is the uppercase version of it: %s",str);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong>  
+      Enter any sentence you like: <code>hello world</code><br>
+      Here is the uppercase version of it: <code>HELLO WORLD</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>2. Enter a string from the user and convert it into Lowercase.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if(str[i]&gt;='A'&& str[i]&lt;='Z'){
+      str[i]=str[i]+32;
+    }
+  }
+  printf("Here is the lowercase version of it: %s",str);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>HELLO WORLD</code><br>
+      Output: <code>hello world</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>3. Convert a string into Sentence Case.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  if(str[0]&gt;='a' && str[0]&lt;='z')str[0]=str[0]-32;
+  for(i=0;str[i];i++){
+    if(str[i-1]=='.' && str[i]&gt;='a'&& str[i]&lt;='z'){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Sentence Case: %s",str);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>this is a test. it works.</code><br>
+      Output: <code>This is a test. It works.</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>4. Convert a string into Title Case.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  if(str[0]&gt;='a' && str[0]&lt;='z')str[0]=str[0]-32;
+  for(i=0;str[i];i++){
+    if((str[i-1]==' ' && str[i]&gt;='a'&& str[i]&lt;='z')||(str[i-1]=='.' && str[i]&gt;='a'&& str[i]&lt;='z')){
+      str[i]=str[i]-32;
+    }
+  }
+  printf("Title Case: %s",str);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>hello world program</code><br>
+      Output: <code>Hello World Program</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>5. Convert a string into Toggle Case.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+
+void main(){
+  char str[50];
+  int i,l;
+  clrscr();
+  printf("Enter any sentence you like: ");
+  gets(str);
+  l=strlen(str);
+  for(i=0;i&lt;l;i+=2){
+    if((str[i]&lt;='Z'&& str[i]&gt;='A')|| (str[i]&gt;='a' && str[i]&lt;='z')){
+      if (str[i]&lt;='Z' && str[i]&gt;='A')str[i]=str[i]+32;
+      else if (str[i]&lt;='z' && str[i]&gt;='a')str[i]=str[i]-32;
+    }
+    if(i%3==0)i=i+2;
+  }
+  puts(str);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>Hello World</code><br>
+      Output: <code>hElLo wOrLd</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>6. Find the length of a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+
+void main(){
+  char str[50];
+  int l;
+  clrscr();
+  printf("Enter the string you like: ");
+  gets(str);
+  l=strlen(str);
+  printf("The final length of your string is %d",l);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>Hello</code><br>
+      Output: <code>The final length of your string is 5</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>7. Compare two strings entered by user.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+
+void main(){
+  char str1[50],str2[50];
+  int l;
+  clrscr();
+  printf("Enter the string 1: ");
+  gets(str1);
+  printf("Enter the string 2: ");
+  gets(str2);
+  l=strcmp(str1,str2);
+  if(l==0)printf("Both strings are same");
+  else printf("Both strings are different");
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input1: <code>hello</code><br>
+      Input2: <code>hello</code><br>
+      Output: <code>Both strings are same</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>8. Concatenate two strings.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+
+void main(){
+  char str1[50],str2[50];
+  clrscr();
+  printf("Enter the string1: ");
+  gets(str1);
+  printf("Enter the string2: ");
+  gets(str2);
+  strcat(str1,str2);
+  printf("Your final string is %s",str1);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input1: <code>Hello</code><br>
+      Input2: <code>World</code><br>
+      Output: <code>HelloWorld</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>9. Copy one string into another.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+
+void main(){
+  char str1[50],str2[50];
+  clrscr();
+  printf("Enter the string1 you like: ");
+  gets(str1);
+  strcpy(str2,str1);
+  printf("Copied string2:  %s",str2);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>OpenAI</code><br>
+      Output: <code>Copied string2: OpenAI</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>10. Enter string and an index, print that character or out of bound.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;conio.h&gt;
+#include&lt;string.h&gt;
+
+void main(){
+  char str[50];
+  int l,d;
+  clrscr();
+  printf("Enter the string you like: ");
+  gets(str);
+  l=strlen(str);
+  printf("Which character you want to print(index): ");
+  scanf("%d",&d);
+  if (d&lt;0) printf("Please enter a number greater than or equal to 0 only");
+  else if(d&lt;l)printf("%c",str[d]);
+  else printf("Out of bound");
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>hello</code><br>
+      Index: <code>2</code><br>
+      Output: <code>l</code></p>
+    </details>
+  </div>
+
+    <div class="question-box">
+    <h3>11. Reverse a string without using strrev().</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i, len;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  len = strlen(str);
+  printf("Reversed string: ");
+  for(i = len - 1; i &gt;= 0; i--){
+    printf("%c", str[i]);
+  }
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>hello</code><br>
+      Output: <code>olleh</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>12. Check if a string is palindrome or not.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[50];
+  int i, len, flag=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  len = strlen(str);
+  for(i=0;i&lt;len/2;i++){
+    if(str[i]!=str[len-i-1]){
+      flag=1;
+      break;
+    }
+  }
+  if(flag==0)printf("Palindrome String");
+  else printf("Not a Palindrome String");
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>madam</code><br>
+      Output: <code>Palindrome String</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>13. Count vowels and consonants in a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100];
+  int i,v=0,c=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i];i++){
+    if((str[i]&gt;='a'&&str[i]&lt;='z')||(str[i]&gt;='A'&&str[i]&lt;='Z')){
+      if(strchr("AEIOUaeiou",str[i]))v++;
+      else c++;
+    }
+  }
+  printf("Vowels: %d\nConsonants: %d",v,c);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>OpenAI</code><br>
+      Output: <code>Vowels: 4, Consonants: 2</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>14. Count number of words in a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100];
+  int i,words=1;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]==' '||str[i]=='\n'||str[i]=='\t')words++;
+  }
+  printf("Total words: %d",words);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>This is C program</code><br>
+      Output: <code>Total words: 4</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>15. Find the frequency of each character in a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100];
+  int freq[256]={0},i;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    freq[(unsigned char)str[i]]++;
+  }
+  printf("Character frequencies:\n");
+  for(i=0;i&lt;256;i++){
+    if(freq[i]!=0)printf("%c = %d\n",i,freq[i]);
+  }
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>hello</code><br>
+      Output:<br>
+      <code>h = 1<br>e = 1<br>l = 2<br>o = 1</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>16. Remove all spaces from a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100],res[100];
+  int i,j=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]!=' ')res[j++]=str[i];
+  }
+  res[j]='\0';
+  printf("String without spaces: %s",res);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>Open AI Rocks</code><br>
+      Output: <code>OpenAIRocks</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>17. Count number of digits, alphabets, and special characters in a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100];
+  int i,alpha=0,digits=0,special=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if((str[i]&gt;='a'&&str[i]&lt;='z')||(str[i]&gt;='A'&&str[i]&lt;='Z'))alpha++;
+    else if(str[i]&gt;='0'&&str[i]&lt;='9')digits++;
+    else special++;
+  }
+  printf("Alphabets: %d\nDigits: %d\nSpecial Characters: %d",alpha,digits,special);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>abc123@!</code><br>
+      Output: <code>Alphabets: 3, Digits: 3, Special Characters: 2</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>18. Find the first occurrence of a character in a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100],ch;
+  int i,flag=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  printf("Enter character to search: ");
+  scanf("%c",&ch);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]==ch){
+      printf("Character found at index %d",i);
+      flag=1;
+      break;
+    }
+  }
+  if(flag==0)printf("Character not found");
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>hello</code><br>
+      Character: <code>l</code><br>
+      Output: <code>Character found at index 2</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>19. Count number of uppercase and lowercase letters in a string.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100];
+  int i,upper=0,lower=0;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(str[i]&gt;='A'&&str[i]&lt;='Z')upper++;
+    else if(str[i]&gt;='a'&&str[i]&lt;='z')lower++;
+  }
+  printf("Uppercase: %d\nLowercase: %d",upper,lower);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>HeLLo</code><br>
+      Output: <code>Uppercase: 3, Lowercase: 2</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>20. Replace all vowels in a string with '*'.</h3>
+    <details>
+      <summary>View Code</summary>
+      <pre><code>#include&lt;stdio.h&gt;
+#include&lt;string.h&gt;
+#include&lt;conio.h&gt;
+
+void main(){
+  char str[100];
+  int i;
+  clrscr();
+  printf("Enter any string: ");
+  gets(str);
+  for(i=0;str[i]!='\0';i++){
+    if(strchr("AEIOUaeiou",str[i]))str[i]='*';
+  }
+  printf("String after replacement: %s",str);
+  getch();
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      Input: <code>Hello World</code><br>
+      Output: <code>H*ll* W*rld</code></p>
+    </details>
+  </div>
+
+</section>
+
+<section id="structures">
+  <h2> Structures</h2>
+
+  <div class="question-box">
+    <h3>1. Create a structure of employee having emp.ID, name, and designation of 50 employees from user and print details in tabular form.</h3>
+     <details>
+      <summary>View Code ▸</summary>
+      <pre><code>#include &lt;stdio.h&gt;
+
+struct employee
+{
+    int id;
+    char name[20];
+    char design[25];
+};
+
+int main()
+{
+    struct employee emp[50];
+
+    printf("Enter details of 50 employees:\n");
+
+    for (int i = 0; i &lt; 50; i++)
+    {
+        printf("\nEmployee %d:\n", i + 1);
+        printf("Enter ID: ");
+        scanf("%d", &emp[i].id);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", emp[i].name);
+        fflush(stdin);
+
+        printf("Enter Designation: ");
+        scanf("%s", emp[i].design);
+    }
+
+    printf("\n\n");
+    printf("| %-5s | %-25s | %-20s |\n", "ID", "Name", "Designation");
+    printf("\n");
+
+    for (int i = 0; i &lt; 50; i++)
+    {
+        printf("| %-5d | %-25s | %-20s |\n", emp[i].id, emp[i].name, emp[i].design);
+    }
+
+    printf("\n");
+
+    return 0;
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      <code>Enter details of 50 employees:
+Employee 1:
+Enter ID: 101
+Enter Name: Aman
+Enter Designation: Manager
+...
+---------------------------------------------------------------
+| ID    | Name                     | Designation         |
+---------------------------------------------------------------
+| 101   | Aman                     | Manager             |
+| 102   | Raj                      | Engineer            |
+| ...   | ...                      | ...                 |
+</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>2. Create a structure of employee having emp.ID, name, and designation of 50 employees and print only ID and Name in tabular form.</h3>
+     <details>
+      <summary>View Code ▸</summary>
+      <pre><code>#include &lt;stdio.h&gt;
+
+struct employee
+{
+    int id;
+    char name[20];
+    char design[25];
+};
+
+int main()
+{
+    struct employee emp[50];
+
+    printf("Enter details of employees:\n");
+
+    for (int i = 0; i &lt; 1; i++)
+    {
+        printf("\nEmployee %d:\n", i + 1);
+        printf("Enter ID: ");
+        scanf("%d", &emp[i].id);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", emp[i].name);
+        fflush(stdin);
+
+        printf("Enter Designation: ");
+        scanf("%s", emp[i].design);
+    }
+
+    printf("\n-\n");
+    printf("| %-5s | %-25s |\n", "ID", "Name");
+    printf("\n");
+
+    for (int i = 0; i &lt; 1; i++)
+    {
+        printf("| %-5d | %-25s |\n", emp[i].id, emp[i].name);
+    }
+
+    printf("\n");
+
+    return 0;
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      <code>Enter details of employees:
+Employee 1:
+Enter ID: 201
+Enter Name: Amanjot
+Enter Designation: Developer
+
+--------------------------------------
+| ID    | Name                     |
+--------------------------------------
+| 201   | Amanjot                  |
+--------------------------------------</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>3. Enter details of 5 students (Roll, Name, Fee, DOB) and print them in ascending order of Roll Number.</h3>
+     <details>
+      <summary>View Code ▸</summary>
+      <pre><code>#include &lt;stdio.h&gt;
+
+struct student
+{
+    int roll;
+    char name[20];
+    int fee;
+    char dob[20];
+};
+
+int main()
+{
+    struct student stu[5], temp;
+
+    printf("Enter details of 5 students:\n");
+
+    for (int i = 0; i &lt; 5; i++)
+    {
+        printf("\nStudent %d:\n", i + 1);
+        printf("Enter Roll Number: ");
+        scanf("%d", &stu[i].roll);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", stu[i].name);
+        fflush(stdin);
+
+        printf("Enter Fees: ");
+        scanf("%d", &stu[i].fee);
+        fflush(stdin);
+
+        printf("Enter DOB: ");
+        scanf("%s", stu[i].dob);
+        fflush(stdin);
+    }
+
+    for (int i = 0; i &lt; 5 - 1; i++)
+    {
+        for (int j = i + 1; j &lt; 5; j++)
+        {
+            if (stu[i].roll &gt; stu[j].roll)
+            {
+                temp = stu[i];
+                stu[i] = stu[j];
+                stu[j] = temp;
+            }
+        }
+    }
+
+    printf("\n\n");
+    printf("| %-10s | %-15s | %-10s | %-12s |\n", "Roll No", "Name", "Fee", "DOB");
+    printf("\n");
+
+    for (int i = 0; i &lt; 5; i++)
+    {
+        printf("| %-10d | %-15s | %-10d | %-12s |\n",
+               stu[i].roll, stu[i].name, stu[i].fee, stu[i].dob);
+    }
+
+    printf("\n");
+
+    return 0;
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      <code>Enter details of 5 students:
+Student 1: Roll=103, Name=Aman, Fee=2000, DOB=12-02-2004
+...
+-------------------------------------------------------------
+| Roll No   | Name            | Fee        | DOB          |
+-------------------------------------------------------------
+| 101       | Sarthak         | 2500       | 03-03-2003   |
+| 102       | Karan           | 2200       | 14-02-2004   |
+| 103       | Aman            | 2000       | 12-02-2004   |
+-------------------------------------------------------------</code></p>
+    </details>
+  </div>
+
+  <div class="question-box">
+    <h3>4. Create a structure of employee and store emp.ID, name, and designation of 50 employees, then print all details in formatted table.</h3>
+     <details>
+      <summary>View Code ▸</summary>
+      <pre><code>#include &lt;stdio.h&gt;
+
+struct employee
+{
+    int id;
+    char name[20];
+    char design[25];
+};
+
+int main()
+{
+    struct employee emp[50];
+
+    printf("Enter details of 50 employees:\n");
+
+    for (int i = 0; i &lt; 50; i++)
+    {
+        printf("\nEmployee %d:\n", i + 1);
+        printf("Enter ID: ");
+        scanf("%d", &emp[i].id);
+        fflush(stdin);
+
+        printf("Enter Name: ");
+        scanf("%s", emp[i].name);
+        fflush(stdin);
+
+        printf("Enter Designation: ");
+        scanf("%s", emp[i].design);
+    }
+
+    printf("\n\n");
+    printf("| %-5s | %-25s | %-20s |\n", "ID", "Name", "Designation");
+    printf("\n");
+
+    for (int i = 0; i &lt; 50; i++)
+    {
+        printf("| %-5d | %-25s | %-20s |\n", emp[i].id, emp[i].name, emp[i].design);
+    }
+
+    printf("\n");
+
+    return 0;
+}</code></pre>
+      <p><strong>Sample Output:</strong><br>
+      <code>---------------------------------------------------------------
+| ID    | Name                     | Designation         |
+---------------------------------------------------------------
+| 101   | Aarav                    | Analyst             |
+| 102   | Reema                    | Tester              |
+| ...   | ...                      | ...                 |
+---------------------------------------------------------------</code></p>
+    </details>
+  </div>
+</section>
+
+<section id="decision">
+  <h2> Decision Control Structure</h2>
+
+  <div>
+   <h3>1. Enter a number and check whether it is positive, negative, or zero</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num &gt; 0)
+        printf("Positive");
+    else if(num &lt; 0)
+        printf("Negative");
+    else
+        printf("Zero");
+}
+    </pre>
+    <pre>Output Example: Enter 5 → Positive</pre>
+  </div>
+
+  <div>
+    <h3>2. Enter a number and check whether it is odd or even</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num % 2 == 0)
+        printf("Even");
+    else
+        printf("Odd");
+}
+    </pre>
+    <pre>Output Example: Enter 7 → Odd</pre>
+  </div>
+
+  <div>
+    <h3>3. Enter a number and check if it is 1-digit, 2-digit, 3-digit, 4-digit, or 5-digit</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num &gt;= 0 &amp;&amp; num &lt; 10)
+        printf("1 digit");
+    else if(num &gt;= 10 &amp;&amp; num &lt; 100)
+        printf("2 digits");
+    else if(num &gt;= 100 &amp;&amp; num &lt; 1000)
+        printf("3 digits");
+    else if(num &gt;= 1000 &amp;&amp; num &lt; 10000)
+        printf("4 digits");
+    else if(num &gt;= 10000 &amp;&amp; num &lt; 100000)
+        printf("5 digits");
+    else
+        printf("More than 5 digits");
+}
+    </pre>
+    <pre>Output Example: Enter 123 → 3 digits</pre>
+  </div>
+
+  <div>
+    <h3>4. Enter marks and print grade: 0-40 Fail, 40-60 C, 60-80 B, 80-100 A, else invalid</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int marks;
+    printf("Enter marks: ");
+    scanf("%d", &marks);
+    if(marks &gt;= 0 &amp;&amp; marks &lt; 40)
+        printf("Fail");
+    else if(marks &gt;= 40 &amp;&amp; marks &lt; 60)
+        printf("C Grade");
+    else if(marks &gt;= 60 &amp;&amp; marks &lt; 80)
+        printf("B Grade");
+    else if(marks &gt;= 80 &amp;&amp; marks &lt;= 100)
+        printf("A Grade");
+    else
+        printf("Invalid Marks");
+}
+    </pre>
+    <pre>Output Example: Enter 75 → B Grade</pre>
+  </div>
+
+  <div>
+    <h3>5. Enter a number and check whether it is decimal or not</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    float num;
+    printf("Enter a number: ");
+    scanf("%f", &num);
+    if((int)num == num)
+        printf("Not a decimal number");
+    else
+        printf("Decimal number");
+}
+    </pre>
+    <pre>Output Example: Enter 5.5 → Decimal number</pre>
+  </div>
+
+  <div>
+    <h3>6. Enter a number and convert positive to negative or negative to positive</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    num = -num;
+    printf("Converted number: %d", num);
+}
+    </pre>
+    <pre>Output Example: Enter 7 → -7</pre>
+  </div>
+
+  <div>
+    <h3>7. Enter a character and check if it is an alphabet</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    if((ch &gt;= 'A' &amp;&amp; ch &lt;= 'Z') || (ch &gt;= 'a' &amp;&amp; ch &lt;= 'z'))
+        printf("Alphabet");
+    else
+        printf("Not an alphabet");
+}
+    </pre>
+    <pre>Output Example: Enter 'G' → Alphabet</pre>
+  </div>
+
+  <div>
+    <h3>8. Enter a number: if negative, print square; if positive, increment 20 times</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num, i;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num &lt; 0)
+        printf("Square: %d", num*num);
+    else {
+        for(i=0;i&lt;20;i++)
+            num++;
+        printf("After increment 20 times: %d", num);
+    }
+}
+    </pre>
+    <pre>Output Example: Enter -3 → Square: 9; Enter 5 → After increment 20 times: 25</pre>
+  </div>
+
+  <div>
+    <h3>9. Enter a number and find its absolute value</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    printf("Absolute value: %d", abs(num));
+}
+    </pre>
+    <pre>Output Example: Enter -8 → Absolute value: 8</pre>
+  </div>
+
+  <div>
+    <h3>10. Enter two numbers and print the greater number</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a,b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a,&b);
+    if(a &gt; b)
+        printf("Greater: %d", a);
+    else
+        printf("Greater: %d", b);
+}
+    </pre>
+    <pre>Output Example: Enter 5 8 → Greater: 8</pre>
+  </div>
+
+  <!-- Continue with questions 11–23 similarly -->
+
+  <div>
+    <h3>11. Enter a number and check if it is divisible by 4</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    if(num % 4 == 0)
+        printf("Divisible by 4");
+    else
+        printf("Not divisible by 4");
+}
+    </pre>
+    <pre>Output Example: Enter 16 → Divisible by 4</pre>
+  </div>
+
+  <div>
+    <h3>12. Enter four characters and check if they are all equal</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    char a,b,c,d;
+    printf("Enter 4 characters: ");
+    scanf(" %c %c %c %c", &a,&b,&c,&d);
+    if(a==b && b==c && c==d)
+        printf("All characters are equal");
+    else
+        printf("Characters are not equal");
+}
+    </pre>
+    <pre>Output Example: Enter a a a a → All characters are equal</pre>
+  </div>
+
+  <div>
+    <h3>13. Enter three numbers and find the greatest</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a,b,c;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a,&b,&c);
+    if(a&gt;b &amp;&amp; a&gt;c)
+        printf("Greatest: %d", a);
+    else if(b&gt;c)
+        printf("Greatest: %d", b);
+    else
+        printf("Greatest: %d", c);
+}
+    </pre>
+    <pre>Output Example: Enter 5 12 9 → Greatest: 12</pre>
+  </div>
+
+  <div>
+    <h3>14. Enter number of days and print months with that number of days</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int days;
+    printf("Enter number of days: ");
+    scanf("%d", &days);
+    if(days==30)
+        printf("Months: April, June, September, November");
+    else if(days==31)
+        printf("Months: January, March, May, July, August, October, December");
+    else if(days==28 || days==29)
+        printf("Month: February");
+    else
+        printf("Invalid input");
+}
+    </pre>
+    <pre>Output Example: Enter 31 → Months: January, March, May, July, August, October, December</pre>
+  </div>
+
+  <div>
+    <h3>15. Enter a one-digit number and print it in words</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter one digit number: ");
+    scanf("%d", &num);
+    switch(num){
+        case 0: printf("Zero"); break;
+        case 1: printf("One"); break;
+        case 2: printf("Two"); break;
+        case 3: printf("Three"); break;
+        case 4: printf("Four"); break;
+        case 5: printf("Five"); break;
+        case 6: printf("Six"); break;
+        case 7: printf("Seven"); break;
+        case 8: printf("Eight"); break;
+        case 9: printf("Nine"); break;
+        default: printf("Invalid input");
+    }
+}
+    </pre>
+    <pre>Output Example: Enter 5 → Five</pre>
+  </div>
+
+  <div>
+    <h3>16. Enter two characters, check if same, else find difference</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    char a,b;
+    printf("Enter two characters: ");
+    scanf(" %c %c", &a,&b);
+    if(a==b)
+        printf("Both characters are same");
+    else
+        printf("Difference: %d", a-b);
+}
+    </pre>
+    <pre>Output Example: Enter A C → Difference: -2</pre>
+  </div>
+
+  <div>
+    <h3>17. Enter three numbers and find the greatest (alternative method)</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a,b,c,max;
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a,&b,&c);
+    max = (a&gt;b) ? ((a&gt;c)?a:c) : ((b&gt;c)?b:c);
+    printf("Greatest: %d", max);
+}
+    </pre>
+    <pre>Output Example: Enter 7 14 9 → Greatest: 14</pre>
+  </div>
+
+  <div>
+    <h3>18. Enter a two-digit number and print it in words</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num, tens, ones;
+    printf("Enter two digit number: ");
+    scanf("%d", &num);
+    tens = num/10;
+    ones = num%10;
+    switch(tens){
+        case 1: printf("One "); break;
+        case 2: printf("Two "); break;
+        case 3: printf("Three "); break;
+        case 4: printf("Four "); break;
+        case 5: printf("Five "); break;
+        case 6: printf("Six "); break;
+        case 7: printf("Seven "); break;
+        case 8: printf("Eight "); break;
+        case 9: printf("Nine "); break;
+    }
+    switch(ones){
+        case 0: printf("Zero"); break;
+        case 1: printf("One"); break;
+        case 2: printf("Two"); break;
+        case 3: printf("Three"); break;
+        case 4: printf("Four"); break;
+        case 5: printf("Five"); break;
+        case 6: printf("Six"); break;
+        case 7: printf("Seven"); break;
+        case 8: printf("Eight"); break;
+        case 9: printf("Nine"); break;
+    }
+}
+    </pre>
+    <pre>Output Example: Enter 50 → Five Zero</pre>
+  </div>
+
+  <div>
+    <h3>19. Enter a character and check if uppercase, lowercase, number, or special character</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    if(ch&gt;='A' &amp;&amp; ch&lt;='Z')
+        printf("Uppercase");
+    else if(ch&gt;='a' &amp;&amp; ch&lt;='z')
+        printf("Lowercase");
+    else if(ch&gt;='0' &amp;&amp; ch&lt;='9')
+        printf("Number");
+    else
+        printf("Special character");
+}
+    </pre>
+    <pre>Output Example: Enter &amp; → Special character</pre>
+  </div>
+
+  <div>
+    <h3>20. Enter a year and check if it is a leap year</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int year;
+    printf("Enter year: ");
+    scanf("%d", &year);
+    if((year%4==0 &amp;&amp; year%100!=0) || (year%400==0))
+        printf("Leap year");
+    else
+        printf("Not a leap year");
+}
+    </pre>
+    <pre>Output Example: Enter 2024 → Leap year</pre>
+  </div>
+
+  <div>
+    <h3>21. Enter date, month, year and check if it is valid</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int d,m,y,valid=1;
+    printf("Enter date, month, year: ");
+    scanf("%d %d %d",&d,&m,&y);
+    if(m&lt;1 || m&gt;12) valid=0;
+    if(d&lt;1) valid=0;
+    if(m==2){
+        int leap = ((y%4==0 &amp;&amp; y%100!=0) || (y%400==0));
+        if((leap &amp;&amp; d&gt;29) || (!leap &amp;&amp; d&gt;28)) valid=0;
+    }
+    else if(m==4||m==6||m==9||m==11){
+        if(d&gt;30) valid=0;
+    } else if(d&gt;31) valid=0;
+    if(valid) printf("Valid date");
+    else printf("Invalid date");
+}
+    </pre>
+    <pre>Output Example: Enter 29 2 2024 → Valid date</pre>
+  </div>
+
+  <div>
+    <h3>22. Enter DOB and current date and find age difference</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int bd, bm, by, cd, cm, cy, age;
+    printf("Enter DOB (dd mm yyyy): ");
+    scanf("%d %d %d",&bd,&bm,&by);
+    printf("Enter current date (dd mm yyyy): ");
+    scanf("%d %d %d",&cd,&cm,&cy);
+    age = cy - by;
+    if(cm&lt;bm || (cm==bm &amp;&amp; cd&lt;bd)) age--;
+    printf("Age: %d years", age);
+}
+    </pre>
+    <pre>Output Example: DOB 5 11 2000, Current 5 11 2025 → Age: 25 years</pre>
+  </div>
+
+  <div>
+    <h3>23. Calculate area and perimeter of a rectangle</h3>
+     <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    float l,w;
+    printf("Enter length and width: ");
+    scanf("%f %f",&l,&w);
+    printf("Area: %.2f\n", l*w);
+    printf("Perimeter: %.2f", 2*(l+w));
+}
+    </pre>
+    <pre>Output Example: Enter 5 3 → Area: 15.00, Perimeter: 16.00</pre>
+  </div>
+</section>
+
+<section id="operators">
+  <h2>Operators</h2>
+ 
+  <div>
+    <h3>1. Write a program to show that example of pre-increment ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a = 5;
+    int b = ++a;
+    printf("a=%d, b=%d", a, b);
+}
+    </pre>
+    <pre>Output Example: a=6, b=6</pre>
+  </div>
+
+  <div>
+    <h3>2. Write a program to show that example of post-increment ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a = 5;
+    int b = a++;
+    printf("a=%d, b=%d", a, b);
+}
+    </pre>
+    <pre>Output Example: a=6, b=5</pre>
+  </div>
+
+  <div>
+    <h3>3. Write a program to show that example of pre-decrement ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a = 5;
+    int b = --a;
+    printf("a=%d, b=%d", a, b);
+}
+    </pre>
+    <pre>Output Example: a=4, b=4</pre>
+  </div>
+
+  <div>
+    <h3>4. Write a program to show that example of post-decrement ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a = 5;
+    int b = a--;
+    printf("a=%d, b=%d", a, b);
+}
+    </pre>
+    <pre>Output Example: a=4, b=5</pre>
+  </div>
+
+  <div>
+    <h3>5. Write a program to enter 2 numbers from user add the number and show the answer , again take 2 number from user subtract the number display the answer ,again take 2 number from user multiply the number display the answer and ,again take 2 number from the user divide the number display the answer ,again take 2 number find the remainder and display the answer ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a,b;
+    printf("Enter two numbers for addition: ");
+    scanf("%d %d",&a,&b);
+    printf("Addition=%d\n", a+b);
+
+```
+printf("Enter two numbers for subtraction: ");
+scanf("%d %d",&a,&b);
+printf("Subtraction=%d\n", a-b);
+
+printf("Enter two numbers for multiplication: ");
+scanf("%d %d",&a,&b);
+printf("Multiplication=%d\n", a*b);
+
+printf("Enter two numbers for division: ");
+scanf("%d %d",&a,&b);
+printf("Division=%d\n", a/b);
+
+printf("Enter two numbers for remainder: ");
+scanf("%d %d",&a,&b);
+printf("Remainder=%d\n", a%b);
+```
+
+} </pre> <pre>Output Example: Addition=7, Subtraction=3, Multiplication=10, Division=2, Remainder=1</pre>
+
+  </div>
+
+  <div>
+    <h3>6. Write a program to enter a number from the user ,the length of the number is depend on the user ,programmer should print the last digit of number ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    printf("Last digit: %d", num%10);
+}
+    </pre>
+    <pre>Output Example: Enter 1234 → Last digit: 4</pre>
+  </div>
+
+  <div>
+    <h3>7. Enter a decimal number from the user (float) and print the right hand side of the decimal point ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    float num;
+    int rhs;
+    printf("Enter a decimal number: ");
+    scanf("%f", &num);
+    rhs = (num - (int)num) * 100000; // up to 5 decimal places
+    printf("Right-hand side: %d", rhs);
+}
+    </pre>
+    <pre>Output Example: Enter 12.345 → Right-hand side: 34500</pre>
+  </div>
+
+  <div>
+    <h3>8. Enter a number from user and find out cube of numbers ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int num;
+    printf("Enter a number: ");
+    scanf("%d", &num);
+    printf("Cube: %d", num*num*num);
+}
+    </pre>
+    <pre>Output Example: Enter 3 → Cube: 27</pre>
+  </div>
+
+  <div>
+    <h3>9. Enter float number from user and round of the number ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    float num;
+    printf("Enter a float number: ");
+    scanf("%f", &num);
+    printf("Rounded: %d", (int)(num + 0.5));
+}
+    </pre>
+    <pre>Output Example: Enter 3.7 → Rounded: 4</pre>
+  </div>
+
+  <div>
+    <h3>10. Enter a lower case character from user and print it into upper case ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    char ch;
+    printf("Enter a lowercase character: ");
+    scanf(" %c", &ch);
+    printf("Uppercase: %c", ch-32);
+}
+    </pre>
+    <pre>Output Example: Enter 'a' → Uppercase: A</pre>
+  </div>
+
+  <div>
+    <h3>11. Enter marks of students and calculate average of student’s marks ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int n, i, marks, sum=0;
+    printf("Enter number of students: ");
+    scanf("%d", &n);
+    for(i=1;i&lt;=n;i++){
+        printf("Enter marks of student %d: ", i);
+        scanf("%d",&marks);
+        sum += marks;
+    }
+    printf("Average marks: %.2f", (float)sum/n);
+}
+    </pre>
+    <pre>Output Example: Enter 3 students with marks 80, 75, 70 → Average marks: 75.00</pre>
+  </div>
+
+  <div>
+    <h3>12. Calculate simple interest = (P x R x T)/ 100</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    float P, R, T, SI;
+    printf("Enter Principal, Rate, Time: ");
+    scanf("%f %f %f",&P,&R,&T);
+    SI = (P*R*T)/100;
+    printf("Simple Interest: %.2f", SI);
+}
+    </pre>
+    <pre>Output Example: P=1000, R=5, T=2 → Simple Interest: 100.00</pre>
+  </div>
+
+</section>
+
+<section id="multi-dimensional-array">
+  <h2>Multi-dimensional Array Programs</h2>
+
+  <div>
+    <h3>1. Enter the four number from user and print it into matrix</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int mat[2][2], i, j;
+    printf("Enter 4 numbers: ");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++){
+            scanf("%d", &mat[i][j]);
+        }
+    }
+    printf("Matrix:\n");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++){
+            printf("%d\t", mat[i][j]);
+        }
+        printf("\n");
+    }
+}
+    </pre>
+    <pre>Output Example: Enter 1 2 3 4 → Matrix: 1 2
+3 4</pre>
+  </div>
+
+  <div>
+    <h3>2. Enter the matrix from and transpose them ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int mat[2][2], trans[2][2], i, j;
+    printf("Enter 4 numbers for 2x2 matrix: ");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++){
+            scanf("%d",&mat[i][j]);
+            trans[j][i] = mat[i][j];
+        }
+    }
+    printf("Transpose Matrix:\n");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++){
+            printf("%d\t", trans[i][j]);
+        }
+        printf("\n");
+    }
+}
+    </pre>
+    <pre>Output Example: Enter 1 2 3 4 → Transpose: 1 3
+2 4</pre>
+  </div>
+
+  <div>
+    <h3>3. Enter 2 matrix from user and add them ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a[2][2], b[2][2], sum[2][2], i, j;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            sum[i][j] = a[i][j] + b[i][j];
+    printf("Sum Matrix:\n");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++)
+            printf("%d\t", sum[i][j]);
+        printf("\n");
+    }
+}
+    </pre>
+    <pre>Output Example: Matrix1: 1 2 3 4, Matrix2: 5 6 7 8 → Sum: 6 8
+10 12</pre>
+  </div>
+
+  <div>
+    <h3>4. Enter 2 matrix from user and subtract them ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a[2][2], b[2][2], sub[2][2], i, j;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            sub[i][j] = a[i][j] - b[i][j];
+    printf("Subtraction Matrix:\n");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++)
+            printf("%d\t", sub[i][j]);
+        printf("\n");
+    }
+}
+    </pre>
+    <pre>Output Example: Matrix1: 5 6 7 8, Matrix2: 1 2 3 4 → Subtraction: 4 4
+4 4</pre>
+  </div>
+
+  <div>
+    <h3>5. Enter 2 matrix from user and multiply them ?</h3>
+    <details>
+      <summary>View Code ▸</summary>
+    <pre>
+#include &lt;stdio.h&gt;
+void main() {
+    int a[2][2], b[2][2], mul[2][2], i, j, k;
+    printf("Enter 4 numbers for first matrix: ");
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            scanf("%d",&a[i][j]);
+    printf("Enter 4 numbers for second matrix: ");
+    for(i=0;i&lt;2;i++)
+        for(j=0;j&lt;2;j++)
+            scanf("%d",&b[i][j]);
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++){
+            mul[i][j]=0;
+            for(k=0;k&lt;2;k++)
+                mul[i][j] += a[i][k]*b[k][j];
+        }
+    }
+    printf("Multiplication Matrix:\n");
+    for(i=0;i&lt;2;i++){
+        for(j=0;j&lt;2;j++)
+            printf("%d\t", mul[i][j]);
+        printf("\n");
+    }
+}
+    </pre>
+    <pre>Output Example: Matrix1: 1 2 3 4, Matrix2: 5 6 7 8 → Multiplication: 19 22
+43 50</pre>
+  </div>
+
+</section>
+
+<button id="backToTopBtn" title="Go to top">↑</button>
+<script src="script.js"></script>
+<link rel="stylesheet" href="back-to-top.css">
+
+</body>
+</html>
+
+ 
